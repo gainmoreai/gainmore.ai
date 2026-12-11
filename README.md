@@ -1,6 +1,6 @@
 # GainMore (gainmore.ai)
 
-[gainmore.ai](https://gainmore.ai) · [简体中文](README.zh-CN.md)
+[gainmore.ai](https://gainmore.ai) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md)
 
 > GainMore helps you manage assets, liabilities, recurring expenses, goals, and notes in one place, giving you a clear view of your wealth. With data-driven insights and an AI assistant, GainMore helps you make better use of your resources, grow your wealth, and gain more.
 > No bank connections. No ads. Your decisions are always yours.

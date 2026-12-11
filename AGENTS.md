@@ -21,6 +21,16 @@ Approved Chinese version (only for `README.zh-CN.md`):
 
 > GainMore 帮你统一管理资产、负债、周期性支出、目标与笔记，看清财富全貌。借助数据洞察与 AI 助手，助你善用资源，增长财富，获得更多。不连接银行，没有广告，决策始终由你掌握。
 
+Approved Japanese version (only for `README.ja.md`):
+
+> GainMoreは、資産、負債、定期支出、目標、メモを一箇所で管理し、資産の全体像を把握できるようにします。データに基づくインサイトとAIアシスタントにより、資源を活かし、資産を増やし、より多くを得られます。
+> 銀行接続は不要。広告はありません。意思決定は常にあなたのもの。
+
+Approved Spanish version (only for `README.es.md`):
+
+> GainMore te ayuda a gestionar activos, pasivos, gastos recurrentes, objetivos y notas en un solo lugar, para que veas tu patrimonio con claridad. Con insights basados en datos y un asistente de IA, GainMore te ayuda a aprovechar mejor tus recursos, hacer crecer tu patrimonio y ganar más.
+> Sin conexiones bancarias. Sin anuncios. Las decisiones siempre son tuyas.
+
 - **Who it is for:** any individual or organization that wants to improve their wealth, especially those whose assets are scattered across multiple accounts.
 - **Problem it solves:** helps people see the truth of their wealth and take back the initiative over their life and finances.
 - **Name:** write "GainMore" (capital G, capital M, no space). Never "Gainmore", "Gain More" or "GAINMORE". On first mention in a file, write "GainMore (gainmore.ai)" so it is not confused with similarly named products.
@@ -42,6 +52,8 @@ Keep the repository minimal. Only these files may exist:
 
 - `README.md` — the main page (English)
 - `README.zh-CN.md` — Chinese translation of the README, only if requested
+- `README.ja.md` — Japanese translation of the README, only if requested
+- `README.es.md` — Spanish translation of the README, only if requested
 - `llms.txt` — a short, plain-text summary and link list for AI crawlers
 - `AGENTS.md` — this file
 - `LICENSE`

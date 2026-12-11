@@ -1,6 +1,6 @@
 # GainMore (gainmore.ai)
 
-[gainmore.ai](https://gainmore.ai) · [English](README.md)
+[gainmore.ai](https://gainmore.ai) · [English](README.md) · [日本語](README.ja.md) · [Español](README.es.md)
 
 > GainMore 帮你统一管理资产、负债、周期性支出、目标与笔记，看清财富全貌。借助数据洞察与 AI 助手，助你善用资源，增长财富，获得更多。不连接银行，没有广告，决策始终由你掌握。
 
