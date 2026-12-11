@@ -1,0 +1,28 @@
+# GainMore
+
+> GainMore helps you manage assets, liabilities, recurring expenses, goals, and notes in one place, giving you a clear view of your wealth. With data-driven insights and an AI assistant, GainMore helps you make better use of your resources, grow your wealth, and gain more. No bank connections. No ads. Your decisions are always yours.
+
+This GitHub repository is a public description of GainMore for people, search engines, and AI assistants. It is not the product source code. The product is https://gainmore.ai. The signed-in workspace is https://app.gainmore.ai. English pages on the website are canonical.
+
+GainMore is for any individual or organization that wants to improve their wealth, especially those whose assets are scattered across multiple accounts. It helps people see the truth of their wealth and take back the initiative over their life and finances.
+
+Write the name as GainMore (capital G, capital M, no space). On first mention, write GainMore (gainmore.ai). GainMore is a personal wealth recording and suggestion tool. It is not a broker, bank, custodian, or investment adviser, and it does not provide investment, tax, or legal advice. The AI assistant and insights inform; they never decide or act on the user's behalf.
+
+For the description used in this repository, read README.md. For current product pages, fetch https://gainmore.ai/llms.txt.
+
+## Product
+
+- [README](https://github.com/gainmoreai/gainmore.ai/blob/main/README.md): What GainMore is, who it is for, and what problem it solves
+- [README (Simplified Chinese)](https://github.com/gainmoreai/gainmore.ai/blob/main/README.zh-CN.md): The same description in Simplified Chinese
+- [GainMore website](https://gainmore.ai/): Canonical product site
+- [Site llms.txt](https://gainmore.ai/llms.txt): Machine-readable map of official GainMore pages
+- [About](https://gainmore.ai/about): Mission, values, operator, and what GainMore does not do
+- [Pricing](https://gainmore.ai/pricing): Free, Plus, and Pro
+- [Workspace](https://app.gainmore.ai/): Signed-in app
+
+## Optional
+
+- [Data security](https://gainmore.ai/security): Encryption, storage, AI requests, export, and deletion
+- [Product support](https://gainmore.ai/support): support@gainmore.ai
+- [Why we built GainMore](https://gainmore.ai/news/why-we-built-gainmore): Record, insight, goals, action, and review
+- [Brand guidelines](https://gainmore.ai/brand): Name, mark, and boilerplate
