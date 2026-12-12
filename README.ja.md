@@ -1,6 +1,6 @@
 # GainMore (gainmore.ai)
 
-[gainmore.ai](https://gainmore.ai) · [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md)
+[gainmore.ai](https://gainmore.ai) · [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md)
 
 > GainMoreは、資産、負債、定期支出、目標、メモを一箇所で管理し、資産の全体像を把握できるようにします。データに基づくインサイトとAIアシスタントにより、資源を活かし、資産を増やし、より多くを得られます。
 > 銀行接続は不要。広告はありません。意思決定は常にあなたのもの。
@@ -74,7 +74,7 @@ AI機能は、あなたが開始したときだけ動きます。送る項目は
 3. メール、Google、GitHub、またはXでログインする。
 4. 一箇所で見たい口座、残高、定期支出、目標を入力する。
 
-公開サイトは英語、簡体字中国語、日本語、スペイン語です。英語ページが正規版です。
+公開サイトは英語、簡体字中国語、繁体字中国語、日本語、スペイン語です。英語ページが正規版です。
 
 ## GainMoreを運営しているのは誰ですか？
 

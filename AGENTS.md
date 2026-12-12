@@ -17,9 +17,13 @@ Use this text verbatim whenever GainMore is first introduced in any file. Do not
 
 If only one sentence fits, use the first sentence alone; it must stand on its own.
 
-Approved Chinese version (only for `README.zh-CN.md`):
+Approved Simplified Chinese version (only for `README.zh-CN.md`):
 
 > GainMore 帮你统一管理资产、负债、周期性支出、目标与笔记，看清财富全貌。借助数据洞察与 AI 助手，助你善用资源，增长财富，获得更多。不连接银行，没有广告，决策始终由你掌握。
+
+Approved Traditional Chinese version (only for `README.zh-Hant.md`):
+
+> GainMore 幫你統一管理資產、負債、週期性支出、目標與筆記，看清財富全貌。借助數據洞察與 AI 助手，助你善用資源，增長財富，獲得更多。不連接銀行，沒有廣告，決策始終由你掌握。
 
 Approved Japanese version (only for `README.ja.md`):
 
@@ -51,7 +55,8 @@ Approved Spanish version (only for `README.es.md`):
 Keep the repository minimal. Only these files may exist:
 
 - `README.md` — the main page (English)
-- `README.zh-CN.md` — Chinese translation of the README, only if requested
+- `README.zh-CN.md` — Simplified Chinese translation of the README, only if requested
+- `README.zh-Hant.md` — Traditional Chinese translation of the README, only if requested
 - `README.ja.md` — Japanese translation of the README, only if requested
 - `README.es.md` — Spanish translation of the README, only if requested
 - `llms.txt` — a short, plain-text summary and link list for AI crawlers

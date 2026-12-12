@@ -14,6 +14,7 @@ For the description used in this repository, read README.md. For current product
 
 - [README](https://github.com/gainmoreai/gainmore.ai/blob/main/README.md): What GainMore is, who it is for, and what problem it solves
 - [README (Simplified Chinese)](https://github.com/gainmoreai/gainmore.ai/blob/main/README.zh-CN.md): The same description in Simplified Chinese
+- [README (Traditional Chinese)](https://github.com/gainmoreai/gainmore.ai/blob/main/README.zh-Hant.md): The same description in Traditional Chinese
 - [README (Japanese)](https://github.com/gainmoreai/gainmore.ai/blob/main/README.ja.md): The same description in Japanese
 - [README (Spanish)](https://github.com/gainmoreai/gainmore.ai/blob/main/README.es.md): The same description in Spanish
 - [GainMore website](https://gainmore.ai/): Canonical product site

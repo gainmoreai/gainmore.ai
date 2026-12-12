@@ -1,6 +1,6 @@
 # GainMore (gainmore.ai)
 
-[gainmore.ai](https://gainmore.ai) · [English](README.md) · [日本語](README.ja.md) · [Español](README.es.md)
+[gainmore.ai](https://gainmore.ai) · [English](README.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [Español](README.es.md)
 
 > GainMore 帮你统一管理资产、负债、周期性支出、目标与笔记，看清财富全貌。借助数据洞察与 AI 助手，助你善用资源，增长财富，获得更多。不连接银行，没有广告，决策始终由你掌握。
 
@@ -73,7 +73,7 @@ AI 助手与洞察只提供信息，从不替你决定，也不替你行动。
 3. 使用邮箱、Google、GitHub 或 X 登录。
 4. 录入你希望集中查看的账户、余额、周期性支出与目标。
 
-公开网站提供英语、简体中文、日语和西班牙语。英文页面为规范版本。
+公开网站提供英语、简体中文、繁体中文、日语和西班牙语。英文页面为规范版本。
 
 ## 谁在运营 GainMore？
 
